@@ -1,0 +1,5 @@
+name: KillStreak
+version: '1.0'
+main: me.killstreak.KillStreakPlugin
+api-version: '26.3'
+softdepend: [PlaceholderAPI]
